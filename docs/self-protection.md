@@ -1,6 +1,6 @@
 # Self-protection and suspension: the full rules
 
-This is the reference behind the summary in the [README](../README.md#self-protection). Every rule here is tested (`tests/test_self_protection.py`, `tests/test_audit_cap_bypass.py`).
+This is the reference behind the summary in the [guide](guide.md#self-protection). Every rule here is tested (`tests/test_self_protection.py`, `tests/test_audit_cap_bypass.py`).
 
 ## Suspension after external content
 
@@ -292,7 +292,7 @@ the right one, short of a rule you write for your own data. Tenure helps you che
 
 ## Field categories and their limits
 
-An MCP or plugin call is split by the kind of field it touches (see the README, "Field categories"). It is a check on
+An MCP or plugin call is split by the kind of field it touches (see the guide, "Field categories"). It is a check on
 what the arguments say, read before the call runs, and, apart from the limits below and your own `fields:` choices, it only makes a call ask more.
 Tested in `tests/test_fields.py` and the classifier tests.
 
