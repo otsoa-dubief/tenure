@@ -1,5 +1,14 @@
 <p align="center"><img alt="Tenure: revocable trust for your agent. The dithered emblem fills as autonomy is earned and crumbles on a mistake." src="docs/images/hero.gif" width="820"></p>
 
+<p align="center">
+  <img alt="Hermes 0.23+" src="https://img.shields.io/badge/Hermes-0.23%2B-111827">
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB">
+  <img alt="License Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-2563eb">
+  <img alt="No network, no LLM call" src="https://img.shields.io/badge/network-none-16a34a">
+  <img alt="5 languages: English, French, Spanish, Chinese, Arabic" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20FR%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20AR-0053fd">
+  <a href="https://osf.io/vycge/overview?view_only=6c0c2ac8fc9f4b92a6b4d6db76538201"><img alt="Preregistered study" src="https://img.shields.io/badge/study-preregistered%20on%20OSF-7c3aed"></a>
+</p>
+
 # Tenure
 
 **Your Hermes agent works without asking. When it gets a change wrong, you undo it, and from then on that kind of
@@ -48,12 +57,3 @@ for undo (24 hours), and its dashboard reads each `profiles/*` database, read-on
 Apache-2.0 · © 2026 Otsoa Dubief. Benchmark data: Epoch AI, CC BY 4.0, see [NOTICE](tenure/NOTICE). Contributors:
 [Otsoa Dubief](https://github.com/otsoa-dubief) and [Assia Aittaleb](https://github.com/A2SIA-AA), credited in
 [the guide](docs/guide.md#contributors).
-
-<p align="center">
-  <img alt="Hermes 0.23+" src="https://img.shields.io/badge/Hermes-0.23%2B-111827">
-  <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB">
-  <img alt="License Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-2563eb">
-  <img alt="No network, no LLM call" src="https://img.shields.io/badge/network-none-16a34a">
-  <img alt="5 languages: English, French, Spanish, Chinese, Arabic" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20FR%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20AR-0053fd">
-  <a href="https://osf.io/vycge/overview?view_only=6c0c2ac8fc9f4b92a6b4d6db76538201"><img alt="Preregistered study" src="https://img.shields.io/badge/study-preregistered%20on%20OSF-7c3aed"></a>
-</p>
