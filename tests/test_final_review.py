@@ -131,18 +131,21 @@ def test_protocol_documents_effective_tier():
 # ---------------------------------------------------------------------------------------------- I2, I3, I4
 def test_privacy_wording_admits_names_in_types():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    guide = (ROOT / "docs" / "guide.md").read_text(encoding="utf-8")    # the full privacy section lives in the guide
     proto = (ROOT / "docs" / "protocol.md").read_text(encoding="utf-8")
-    for text in (readme, proto):
+    for text in (readme, guide, proto):
         low = " ".join(text.lower().split())
         assert "never a command, a path, an argument" not in low
         assert "never hold a command, a path, an argument" not in low
+    for text in (guide, proto):
+        low = " ".join(text.lower().split())
         assert "the ledger keeps them" in low
         assert "redact them by default" in low
 
 
 def test_readme_suspension_names_the_exact_list():
-    readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
-    assert "after using one of these tools or commands" in readme
+    guide = " ".join((ROOT / "docs" / "guide.md").read_text(encoding="utf-8").split())
+    assert "after using one of these tools or commands" in guide
 
 
 def test_dashboard_never_promises_any_change_shows():

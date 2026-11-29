@@ -42,4 +42,4 @@ only faults not yet redeemed.
 
 Carry-over is our addition; strict mode is the study. The public-benchmark veto is our addition too.
 
-This page will give the results, whatever they are, when the study is published. The README section [The study behind the rule](../README.md#the-study-behind-the-rule) describes the question, the preregistration and the experiment now running.
+This page will give the results, whatever they are, when the study is published. The guide's section [The study behind the rule](guide.md#the-study-behind-the-rule) describes the question, the preregistration and the experiment now running.
