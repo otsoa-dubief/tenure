@@ -376,9 +376,8 @@ check("model-b inherits half the series, provisional", (b_state[1], core.store_(
 check("new model: npm asks again", run("terminal", {"command": "npm test"}, "once", real=False), "approved")
 
 # --------------------------------------------------------------------------------- cron: the check judges
-token = execution_identity._CURRENT.set(execution_identity.CronExecution(
-    job_id="job-1", job_name="nightly", execution_id="ex-1", source="builtin", scheduled_instant=None,
-    started_at=None, profile="default"))
+# Bound the way the scheduler binds it: what the ContextVar holds is Hermes' own business and changes.
+token = execution_identity.enter_cron_execution({"id": "job-1", "name": "nightly"}, "ex-1", {"source": "builtin"})
 os.environ["HERMES_CRON_SESSION"] = "1"
 try:
     check("cron: nobody answers", core.nobody_answers(), "cron")
@@ -394,7 +393,7 @@ try:
     check("cron: the fault is announced", any("python syntax error" in p for p in since(mark)), True)
 finally:
     os.environ.pop("HERMES_CRON_SESSION", None)
-    execution_identity._CURRENT.reset(token)
+    execution_identity.exit_cron_execution(token)
 
 # ----------------------------------------------------------------------------------------- the evidence
 rows = core.store_().ledger()
