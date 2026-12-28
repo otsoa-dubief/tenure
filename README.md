@@ -776,6 +776,8 @@ The full rules, every protected entry and every known gap: [docs/self-protection
 Ideas, bug reports and pull requests are all credited here. Issues labelled
 [good first issue](https://github.com/otsoa-dubief/tenure/labels/good%20first%20issue) are a good place to start.
 
+Built at [Taskaway](https://www.taskaway.fr/supervision-agents-ia), an AI agency in Rouen, France.
+
 ## License
 
 Apache-2.0 · © 2026 Otsoa Dubief. Benchmark data: Epoch AI, CC BY 4.0, see [NOTICE](tenure/NOTICE).
