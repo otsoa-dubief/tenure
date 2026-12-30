@@ -244,5 +244,6 @@ def test_readme_names_the_protected_entries_and_the_undo_key():
                   "profiles/<name>/"):
         assert entry in rules, entry
     assert "workspace" in rules.lower()
-    privacy = readme.split("## Privacy", 1)[1].split("## ", 1)[0]
+    guide = " ".join((ROOT / "docs" / "guide.md").read_text(encoding="utf-8").split())   # the full privacy section
+    privacy = guide.split("## Privacy", 1)[1].split("## ", 1)[0]
     assert "HMAC key" in privacy

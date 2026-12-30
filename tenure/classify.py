@@ -5557,7 +5557,7 @@ def _shell_read(command: str, cwd=None, home=None, depth: int = 0) -> tuple[str,
 
 
 # Programs that bring in content from another host (HTTP clients, text browsers, downloaders, raw sockets), and the
-# git subcommands that bring in someone else's commits. Listed in the README.
+# git subcommands that bring in someone else's commits. Listed in docs/guide.md.
 EXTERNAL_PROGRAMS = frozenset({"curl", "wget", "http", "https", "xh", "xhs", "lynx", "w3m", "links", "aria2c", "nc",
                                "ncat"})
 GIT_EXTERNAL = frozenset({"clone", "pull", "fetch"})
